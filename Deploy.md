@@ -1,5 +1,6 @@
 # AWS
 make and EC2 instance and and RDS with mysql
+make sure the rds and ec2 are in the same vpc and have security groups that let them talk
 
 ## Install git and node
 git
